@@ -1,0 +1,16 @@
+@font-face{font-family:G;src:url(/garamond-normal.woff2);font-style:normal;font-display:swap}
+@font-face{font-family:G;src:url(/garamond-italic.woff2);font-style:italic;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#fbf6ea;color:#26211e;font:1.25rem/1.5 G,Georgia,serif}
+main{max-width:38rem;margin:0 auto;padding:1.5rem 1.4rem 4rem}
+.aviso{font-size:1rem;font-style:italic;margin:0 0 2rem;color:#5d534c}
+img.d{display:block;height:auto;width:calc(100% + 2.8rem);margin:0 -1.4rem}
+h1{font-weight:400;font-size:clamp(2.6rem,11vw,4rem);line-height:1.05;margin:1rem 0 2rem}
+h2{font-weight:400;font-size:1.9rem;line-height:1.15;margin:3.5rem 0 1rem;text-wrap:balance}
+p{margin:0 0 1rem;text-wrap:pretty}
+a{color:#86263a;text-underline-offset:.15em}
+a:focus-visible{outline:2px solid #86263a;outline-offset:3px}
+.f{border-top:1px solid #d9cdb8;padding:1.1rem 0 .3rem}
+.r{font-size:1rem;line-height:1.4;color:#5d534c;overflow-wrap:anywhere}
+.v{font-size:1.5rem;line-height:1.35;font-style:italic}
+footer{border-top:1px solid #d9cdb8;margin-top:3.5rem;padding-top:1rem;font-size:1rem;color:#5d534c}
