@@ -14,3 +14,6 @@ a:focus-visible{outline:2px solid #86263a;outline-offset:3px}
 .r{font-size:1rem;line-height:1.4;color:#5d534c;overflow-wrap:anywhere}
 .v{font-size:1.5rem;line-height:1.35;font-style:italic}
 footer{border-top:1px solid #d9cdb8;margin-top:3.5rem;padding-top:1rem;font-size:1rem;color:#5d534c}
+img.b{display:block;width:100%;max-width:26rem;height:auto;margin:0 auto}
+.l{list-style:none;margin:0 0 1.5rem;padding:0;columns:2;column-gap:1.5rem}
+.l a{display:block;padding:.45rem 0;break-inside:avoid}
